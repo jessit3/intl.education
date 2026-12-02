@@ -236,3 +236,15 @@ img.cover{width:100%;max-width:420px;height:auto;border-radius:8px;box-shadow:0 
 .store .flag{white-space:nowrap;flex:0 0 auto}
 .store .lbl{display:flex;flex-direction:column;line-height:1.3}
 .store .lbl .dom{margin:0;font-weight:600;font-size:.9rem;color:var(--ink-soft)}
+.orgs{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.org{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start;background:var(--white);border:2px solid var(--panel);border-radius:20px;padding:24px}
+.org img,.logo-ph{width:64px;height:64px;border-radius:14px;object-fit:contain;background:var(--white)}
+.logo-ph{display:grid;place-items:center;background:var(--panel);font-family:var(--head);font-weight:800;font-size:1.3rem;color:var(--ink)}
+.org h3{margin-bottom:.3rem}
+.org p{margin:0 0 .6rem;font-size:1.0625rem;color:var(--ink-soft)}
+.org-link{font-weight:800}
+.marquee-wrap{background:var(--white);border-top:2px solid var(--panel);border-bottom:2px solid var(--panel)}
+.bigquote{margin:0;max-width:900px}
+.bigquote blockquote{margin:0}
+.bigquote p{font-family:var(--head);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.4;max-width:none;margin:0 0 1rem}
+.bigquote figcaption{font-weight:700;color:var(--ink-soft)}
