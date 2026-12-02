@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.intl.education/sitemap.xml
+Sitemap: https://intl.education/sitemap.xml
