@@ -14,7 +14,7 @@
   var CLARITY_ID = "";   // e.g. "abc123xyz"
   var UET_ID = "";       // e.g. "12345678"
   var META_PIXEL_ID = "2085022399058293";  // Meta (Facebook) Pixel
-  var GA_ID = "";        // Google Analytics 4, e.g. "G-ABC123XYZ"
+  var GA_ID = "G-4RTBKQQ1Z9";        // Google Analytics 4, e.g. "G-ABC123XYZ"
 
   var KEY = "intl-cookie-choice"; // "accepted" or "rejected"
 
