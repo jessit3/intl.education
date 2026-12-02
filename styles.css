@@ -250,3 +250,13 @@ img.cover{width:100%;max-width:420px;height:auto;border-radius:8px;box-shadow:0 
 .bigquote figcaption{font-weight:700;color:var(--ink-soft)}
 @media (max-width:1000px){ol.path[style]{grid-template-columns:1fr 1fr !important}}
 @media (max-width:600px){ol.path[style]{grid-template-columns:1fr !important}}
+.bubble{position:relative;margin:0 0 28px;max-width:860px;background:var(--white);border-radius:28px;padding:clamp(28px,4vw,44px);box-shadow:0 10px 30px rgba(60,36,21,.08)}
+.bubble::after{content:'';position:absolute;left:56px;bottom:-22px;border-width:24px 22px 0 0;border-style:solid;border-color:var(--white) transparent transparent transparent}
+.bubble blockquote{margin:0}
+.bubble p{font-family:var(--head);font-weight:700;font-size:clamp(1.2rem,2.2vw,1.6rem);line-height:1.45;max-width:none;margin:0 0 1rem}
+.bubble figcaption{color:var(--ink-soft);font-size:1.0625rem}
+.bubble figcaption strong{color:var(--ink)}
+.bubble .stars{display:block;color:#C9961A;letter-spacing:3px;font-size:1.2rem;margin-bottom:.3rem}
+.worries .bubble{background:var(--white)}
+section:not(.worries) .bubble{background:var(--panel)}
+section:not(.worries) .bubble::after{border-color:var(--panel) transparent transparent transparent}
