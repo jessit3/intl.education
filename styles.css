@@ -272,5 +272,15 @@ section:not(.worries) .bubble::after{border-color:var(--panel) transparent trans
 .worries .post a{background:var(--bg)}
 @media (max-width:960px){.posts{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.posts{grid-template-columns:1fr}}
-@media (max-width:1180px){.nav{gap:20px}}
-@media (max-width:1080px){.nav a[href="quest"],.nav a[href="blog"]{display:none}}
+@media (max-width:1180px){.nav{gap:18px}.nav a{font-size:.95rem}.brand{font-size:1.3rem}}
+@media (max-width:1040px){.nav{gap:13px}.nav a{font-size:.9rem}.nav .btn{padding:8px 14px}.brand img{width:36px;height:36px}}
+/* Phone menu */
+.mnav{display:none;position:relative}
+.mnav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;font-weight:800;font-size:.95rem}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary svg{width:18px;height:18px}
+.mnav-panel{position:absolute;right:0;top:calc(100% + 10px);z-index:50;min-width:230px;background:var(--white);border-radius:var(--radius);box-shadow:0 12px 32px rgba(60,36,21,.18);padding:10px;display:flex;flex-direction:column}
+.nav .mnav-panel a:not(.btn){display:block;padding:12px 14px;border-radius:10px;font-size:1.05rem}
+.nav .mnav-panel a:hover{background:var(--panel);text-decoration:none}
+@media (max-width:860px){.mnav{display:block}.nav{gap:10px}}
+@media (max-width:420px){.nav .btn{display:none}.brand{font-size:1.25rem}}
