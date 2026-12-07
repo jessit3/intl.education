@@ -161,11 +161,11 @@ footer a,footer .cookie-link{color:var(--ink)}
 .ticks{list-style:none;padding:0;margin:1.5rem 0 0}
 .ticks li{position:relative;padding-left:2.1rem;margin-bottom:.9rem;max-width:62ch}
 .ticks li::before{content:'';position:absolute;left:0;top:.42em;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--teal)}
-.price-card{background:var(--action);color:var(--white);border-radius:24px;padding:clamp(32px,5vw,56px)}
-.price-card h2,.price-card h3,.price-card p,.price-card li{color:var(--white)}
+.price-card{background:var(--white);color:var(--ink);border:2px solid var(--panel);border-radius:24px;padding:clamp(32px,5vw,56px)}
+.price-card h2,.price-card h3,.price-card p,.price-card li{color:var(--ink)}
 .price-card .big{font-family:var(--head);font-weight:800;font-size:clamp(3.5rem,8vw,5.5rem);line-height:1;margin:.2em 0 .1em}
-.price-card .ticks li::before{background:var(--accent)}
-.price-card a:not(.btn){color:var(--white)}
+.price-card .ticks li::before{background:var(--teal)}
+.price-card a:not(.btn){color:var(--action)}
 .faq details{border-top:2px solid var(--ink);padding:6px 0}
 .faq details:last-child{border-bottom:2px solid var(--ink)}
 .faq summary{cursor:pointer;list-style:none;font-family:var(--head);font-weight:700;font-size:1.25rem;padding:18px 44px 18px 0;position:relative}
@@ -311,3 +311,14 @@ section:not(.worries) .bubble::after{border-color:var(--panel) transparent trans
 @media (max-width:480px){.foot-follow{flex-direction:column;align-items:flex-start}}
 .posts.legal-grid{grid-template-columns:repeat(2,1fr)}
 @media (max-width:600px){.posts.legal-grid{grid-template-columns:1fr}}
+
+.price-card .btn-light{background:var(--action);color:var(--white)}
+.price-card .btn-light:hover{background:var(--action-hover)}
+.price-card.light .btn-light{background:var(--white);color:var(--ink)}
+/* Scholarship callout */
+.sun-box{background:#FCE9A6;border-radius:24px;padding:clamp(32px,5vw,56px);display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start}
+.sun-box svg{width:72px;height:72px}
+.sun-box h2{margin-bottom:.4em}
+.sun-box p{max-width:62ch}
+.sun-box .eyebrow{margin-bottom:.6rem}
+@media (max-width:640px){.sun-box{grid-template-columns:1fr;gap:16px}.sun-box svg{width:56px;height:56px}}
