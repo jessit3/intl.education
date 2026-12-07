@@ -11,7 +11,7 @@
    - Google Analytics: Admin > Data streams > Measurement ID (G-...)
    ============================================================ */
 (function () {
-  var CLARITY_ID = "";   // e.g. "abc123xyz"
+  var CLARITY_ID = "w33mephxid";   // e.g. "abc123xyz"
   var UET_ID = "";       // e.g. "12345678"
   var META_PIXEL_ID = "2085022399058293";  // Meta (Facebook) Pixel
   var GA_ID = "G-4RTBKQQ1Z9";        // Google Analytics 4, e.g. "G-ABC123XYZ"
@@ -94,7 +94,7 @@
     var privacy = (document.querySelector('link[rel="privacy-policy"]') || {}).href || "privacy";
     bar.innerHTML =
       '<h2 id="cc-title">Your cookie choice</h2>' +
-      '<p>We’d like to use Microsoft Clarity and Microsoft Advertising cookies to see how people use this site and to improve it. They stay off unless you say yes. <a href="' + privacy + '#cookies">Read our privacy policy</a>.</p>' +
+      '<p>We’d like to use Google Analytics, Microsoft Clarity and Meta (Facebook) cookies to see how people use this site, improve it and measure our ads. They stay off unless you say yes. <a href="' + privacy + '#cookies">Read our privacy policy</a>.</p>' +
       '<div class="cc-btns"><button type="button" class="cc-btn" data-cc="accepted">Accept all</button>' +
       '<button type="button" class="cc-btn" data-cc="rejected">Reject all</button></div>';
     document.body.appendChild(bar);
