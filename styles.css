@@ -260,3 +260,17 @@ img.cover{width:100%;max-width:420px;height:auto;border-radius:8px;box-shadow:0 
 .worries .bubble{background:var(--white)}
 section:not(.worries) .bubble{background:var(--panel)}
 section:not(.worries) .bubble::after{border-color:var(--panel) transparent transparent transparent}
+
+/* Blog and Quest pages */
+.posts{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.post a{display:flex;flex-direction:column;height:100%;box-sizing:border-box;background:var(--white);border-radius:var(--radius);padding:28px 26px;text-decoration:none;color:var(--ink);border:2px solid transparent;transition:transform .2s ease,border-color .2s ease}
+.post a:hover{transform:translateY(-3px);border-color:var(--ink)}
+.post .date{font-weight:800;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 .6rem}
+.post h3{font-size:1.25rem;line-height:1.25;margin:0 0 .6rem}
+.post p{margin:0;color:var(--ink-soft);font-size:1.05rem}
+.post .more{margin-top:auto;padding-top:1rem;font-weight:800;color:var(--action)}
+.worries .post a{background:var(--bg)}
+@media (max-width:960px){.posts{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.posts{grid-template-columns:1fr}}
+@media (max-width:1180px){.nav{gap:20px}}
+@media (max-width:1080px){.nav a[href="quest"],.nav a[href="blog"]{display:none}}
