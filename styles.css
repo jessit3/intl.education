@@ -309,3 +309,5 @@ section:not(.worries) .bubble::after{border-color:var(--panel) transparent trans
 .foot-base a{color:var(--ink-soft)}
 @media (max-width:860px){.foot-cols{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.foot-follow{flex-direction:column;align-items:flex-start}}
+.posts.legal-grid{grid-template-columns:repeat(2,1fr)}
+@media (max-width:600px){.posts.legal-grid{grid-template-columns:1fr}}
