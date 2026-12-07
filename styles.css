@@ -70,7 +70,7 @@ p{margin:0 0 1em;max-width:62ch}
 /* Path */
 .path{list-style:none;padding:0;margin:3rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:step}
 .step{position:relative;padding:36px 28px 32px;border-radius:var(--radius);border:2px solid var(--ink)}
-.step.main{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.step.main{background:var(--action);color:var(--white);border-color:var(--action)}
 .step.main h3,.step.main .when{color:var(--white)}
 .step .num{font-family:var(--head);font-weight:800;font-size:4.5rem;line-height:1;color:var(--teal);margin-bottom:.5rem}
 .step.main .num{color:var(--accent)}
@@ -120,9 +120,11 @@ p{margin:0 0 1em;max-width:62ch}
 @media (max-width:560px){.honest{grid-template-columns:1fr}}
 
 /* Closing */
-.closing{background:var(--ink);color:var(--white);text-align:left}
+.closing{background:var(--accent);color:var(--ink);text-align:left}
 .closing .wrap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
-.closing h2,.closing p{color:var(--white)}
+.closing h2{color:var(--ink)}.closing p{color:var(--ink-soft)}
+.closing svg [stroke]{stroke:var(--ink)}
+.closing .btn-light{background:var(--action);color:var(--white)}.closing .btn-light:hover{background:var(--action-hover)}
 .closing svg{width:220px;height:220px}
 @media (max-width:860px){.closing .wrap{grid-template-columns:1fr}.closing svg{width:140px;height:140px}}
 
@@ -159,7 +161,7 @@ footer a,footer .cookie-link{color:var(--ink)}
 .ticks{list-style:none;padding:0;margin:1.5rem 0 0}
 .ticks li{position:relative;padding-left:2.1rem;margin-bottom:.9rem;max-width:62ch}
 .ticks li::before{content:'';position:absolute;left:0;top:.42em;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--teal)}
-.price-card{background:var(--ink);color:var(--white);border-radius:24px;padding:clamp(32px,5vw,56px)}
+.price-card{background:var(--action);color:var(--white);border-radius:24px;padding:clamp(32px,5vw,56px)}
 .price-card h2,.price-card h3,.price-card p,.price-card li{color:var(--white)}
 .price-card .big{font-family:var(--head);font-weight:800;font-size:clamp(3.5rem,8vw,5.5rem);line-height:1;margin:.2em 0 .1em}
 .price-card .ticks li::before{background:var(--accent)}
@@ -284,3 +286,26 @@ section:not(.worries) .bubble::after{border-color:var(--panel) transparent trans
 .nav .mnav-panel a:hover{background:var(--panel);text-decoration:none}
 @media (max-width:860px){.mnav{display:block}.nav{gap:10px}}
 @media (max-width:420px){.nav .btn{display:none}.brand{font-size:1.25rem}}
+
+/* Footer */
+.site-foot{background:var(--white);border-top:2px solid var(--panel);padding:56px 0 28px;color:var(--ink-soft);font-size:1rem}
+.site-foot .wrap{display:block}
+.foot-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.foot-cols h2{font-family:var(--body);font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 .9rem}
+.foot-cols ul{list-style:none;margin:0;padding:0}
+.foot-cols li{margin:0 0 .55rem}
+.foot-cols a{color:var(--ink);text-decoration:none;font-weight:600}
+.foot-cols a:hover{text-decoration:underline;text-underline-offset:4px}
+.foot-follow{display:flex;align-items:center;gap:18px;margin-top:40px;padding-top:28px;border-top:1px solid var(--panel)}
+.foot-follow p{margin:0;font-weight:800;color:var(--ink)}
+.foot-follow ul{list-style:none;display:flex;gap:10px;margin:0;padding:0}
+.foot-follow a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--bg);color:var(--ink);transition:background .2s ease}
+.foot-follow a:hover{background:var(--panel)}
+.foot-follow svg{width:20px;height:20px}
+.foot-base{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:28px;padding-top:20px;border-top:1px solid var(--panel);font-size:.85rem}
+.foot-base .brand{font-size:1.05rem}
+.foot-base .brand img{width:28px;height:28px}
+.foot-base p{margin:0}
+.foot-base a{color:var(--ink-soft)}
+@media (max-width:860px){.foot-cols{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.foot-follow{flex-direction:column;align-items:flex-start}}
