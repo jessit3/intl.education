@@ -21,3 +21,10 @@
 - The home page questions appear twice: in the page and in the FAQ data in the head. Keep them the same.
 - The nine Rebels sundae is drawn in `index.html`; the clicks and lines are in `home.js`.
 - 1:1 prices are only in `info/1to1-info.pdf`, which robots.txt asks search engines to skip. Keep them off the pages.
+
+## In the workshop (the roadmap pages)
+- `workshop`, `my-spark`, `meridia`, `rebels-path` and `rebel-reader` are all built from one file: `workshop.json`. Don't edit those five pages by hand.
+- To update one: change its "stage" (Idea, Building, Testing or Open), "now", "next" or "later" in `workshop.json`, set "updated" to today's date, then run `python3 tools/build-workshop.py`. Or ask Claude: "update My Spark on the workshop page."
+- New screenshots go in `img/workshop/` as .webp. Use sample names only, never a real child's.
+- After changing the menu or footer, run the script again so these pages match.
+- The home page questions follow Inspire, Nurture, Transform, Learn. Keep the same words in the page and in the FAQ data in the head.
