@@ -6,9 +6,14 @@
 
 `kids.html` is for children and must never load `consent.js`, analytics, Clarity or the Meta pixel. Picking "Kid" on the home page sends visitors there.
 
-## The free quest (January 2027)
-- Every compass path ends at the same freebie: a printable quest card for the skill they chose. The four PDFs are in `quests/`.
-- Grown-ups give a first name and email in the FEA Create form "Compass Quest freebie" (`FORM` in `compass.js`), then land on `quest-cards`.
-- The form link carries the audience and skill (for example `utm_campaign=quest-parent`, `utm_content=money`). Never put a name, email or child's age in a link.
-- Children never see the form. They get a challenge on the page and a button to fetch a grown-up.
-- Home page layout lives in `home.css`. The globe is the one button that opens the compass. The four pictures open it one step along.
+## The free quests (January 2027)
+- Every compass path ends at a free quest for the chosen skill. The four PDFs in `quests/` are branching games in brand colors: two wheels (words, feelings) and two winding boards (money, AI).
+- Grown-ups give a first name and email in the FEA Create form "Compass Quest freebie" (`FORM` in `compass.js`), then land on `quest-cards`. Children never see the form.
+- Form links carry the audience and skill only. Never put a name, email or child's age in a link.
+
+## Home page, top menu and helper
+- Green and gold belong to the compass only. Everything else uses the brand colors in `styles.css`. Home page layout is in `home.css`; tabs and rotating quotes are in `home.js`.
+- The top menu and the "Where would you like to start?" tabs show the same four strands: who you are, a skill, a challenge, a way to get involved. If you change one, change both, on every page.
+- Every item opens a card first (what it is, what happens next, one button). Edit the cards in `P`, `NEXT`, `PICK` and `ALSO` in `compass.js`.
+- Links from anywhere: `./?go=money`, `./?go=door`, `./?go=school`, `./?quest=words`.
+- `ask.js` is the helper at the bottom right. It matches words to written answers. It is not an AI, and it saves and sends nothing. Update its dates and prices when a program changes.
