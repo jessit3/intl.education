@@ -22,7 +22,7 @@ def shot(p,i,lazy=True):
     return f'<figure class="ws-shot{" ws-phone" if p.get("phone") else ""}"><div><img src="img/workshop/{f}" width="{w}" height="{h}" alt="{e(alt)}"{" loading=lazy" if lazy else ""}></div><figcaption>{e(cap)}</figcaption></figure>'
 def stage(p):
     n=S.index(p['stage'])
-    return '<ol class="ws-stage" aria-label="How far along it is">'+''.join(f'<li class="{"done" if i<n else "on" if i==n else ""}"{" aria-current=step" if i==n else ""}>{s}</li>' for i,s in enumerate(S))+'</ol>'
+    return f'<p class="sr-only">Stage now: {p["stage"]}.</p>'+'<ol class="ws-stage" aria-label="How far along it is">'+''.join(f'<li class="{"done" if i<n else "on" if i==n else ""}"{" aria-current=step" if i==n else ""}>{s}</li>' for i,s in enumerate(S))+'</ol>'
 def mail(p):
     from urllib.parse import quote
     return f'mailto:hello@intl.education?subject={quote(p["subject"])}&amp;body={quote("Hi Jess and James,"+chr(10)*2+"I’d like to hear more about "+p["name"]+"."+chr(10)*2+"My name: ")}'
