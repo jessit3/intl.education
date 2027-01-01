@@ -126,7 +126,7 @@ face.addEventListener('pointerover',e=>{const b=e.target.closest('.cmp-pt');if(b
 foot.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.className=='cmp-all'){all=true;track('compass_list');push();draw(true)}else back(+b.dataset.back)});
 again.addEventListener('click',()=>{if(busy)return;track('compass_restart',{from_step:path.length});all=false;gift=null;path=[...base];push();draw(true)});$('close').addEventListener('click',()=>shut());dlg.addEventListener('cancel',e=>{e.preventDefault();shut()});
 dlg.addEventListener('keydown',e=>{const d={ArrowUp:'N',ArrowRight:'E',ArrowDown:'S',ArrowLeft:'W'}[e.key];if(d&&!dlg.classList.contains('done')){e.preventDefault();face.querySelector('.'+d)?.focus()}});
-end.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;track('compass_follow',{ending:P[a.dataset.go][0]})});
+end.addEventListener('click',e=>{if(DEMO&&e.target.closest('[data-grown]')){e.preventDefault();gift=path[1];draw(true);return}const a=e.target.closest('[data-go]');if(!a)return;track('compass_follow',{ending:P[a.dataset.go][0]})});
 document.addEventListener('click',e=>{const a=e.target.closest('[data-compass],[data-quest]');if(!a||e.ctrlKey||e.metaKey)return;e.preventDefault();const k=a.dataset.compass||a.dataset.quest;if(k=='kid'&&!KIDS&&!DEMO){location.href='kids#compass';return}open(a,false,k)});
 /* a child's "Get a grown-up" link lands here with the right quest open */
 {const k=new URLSearchParams(location.search).get('quest');if(!KIDS&&k in SK){history.replaceState(null,'',location.pathname);setTimeout(()=>open(document.querySelector('.compass-globe'),false,k),300)}}
