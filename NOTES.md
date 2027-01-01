@@ -7,7 +7,7 @@
 `kids.html` is for children and must never load `consent.js`, analytics, Clarity or the Meta pixel. Picking "Kid" on the home page sends visitors there.
 
 ## The free quests (January 2027)
-- Every compass path ends at a free quest for the chosen skill. The four PDFs in `quests/` are branching games in brand colors: two wheels (words, feelings) and two winding boards (money, AI).
+- Every compass path ends at a free quest for the chosen skill. The four PDFs in `quests/` are branching games in brand colors: two wheels (words, feelings) and two simple arrow boards (money, AI). Page two explains why it matters, with real references. Check the source before changing a research line.
 - Grown-ups give a first name and email in the FEA Create form "Compass Quest freebie" (`FORM` in `compass.js`), then land on `quest-cards`. Children never see the form.
 - Form links carry the audience and skill only. Never put a name, email or child's age in a link.
 
