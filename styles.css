@@ -330,3 +330,7 @@ section:not(.worries) .bubble::after{border-color:var(--panel) transparent trans
 .mnav .md>summary{border:0;padding:12px 14px;font-weight:800;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center}.md+.md{border-top:1px solid var(--panel)}
 @media (max-width:940px){.dd{display:none}.mnav{display:block}.nav{gap:10px}.mnav-panel{min-width:min(300px,86vw);max-height:75vh;overflow:auto}}
 @media (max-width:1180px){.nav{gap:20px}}
+
+/* Inspire, Nurture, Transform, Learn: one color each, everywhere */
+.n-inspire{--n:#037A8C}.n-nurture{--n:#8a5299}.n-transform{--n:#4264ae}.n-learn{--n:#3c2415}.n-ex{--n:#5c4637}
+.dd>summary{color:var(--n);font-weight:800}.dd-panel p{margin:0;padding:8px 14px 4px;font-weight:800;color:var(--n);font-size:1rem}.dd-panel{min-width:350px;border-top:5px solid var(--n)}.to{font-style:normal}.md>summary span{color:var(--n)}.md>summary small{color:var(--ink-soft);font-size:.95rem;font-weight:600;margin-left:6px}

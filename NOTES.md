@@ -13,7 +13,11 @@
 
 ## Home page, top menu and helper
 - Green and gold belong to the compass only. Everything else uses the brand colors in `styles.css`. Home page layout is in `home.css`; tabs and rotating quotes are in `home.js`.
-- The top menu and the "Where would you like to start?" tabs show the same four strands: who you are, a skill, a challenge, a way to get involved. If you change one, change both, on every page.
+- The top menu and the "Where would you like to start?" tabs spell the name: Inspire (who it is for), Nurture (skills), Transform (challenges), Learn (how to join in). Each has one color, set in `styles.css` (.n-inspire and so on). If you change one, change both, on every page.
 - Every item opens a card first (what it is, what happens next, one button). Edit the cards in `P`, `NEXT`, `PICK` and `ALSO` in `compass.js`.
 - Links from anywhere: `./?go=money`, `./?go=door`, `./?go=school`, `./?quest=words`.
 - `ask.js` is the helper at the bottom right. It matches words to written answers. It is not an AI, and it saves and sends nothing. Update its dates and prices when a program changes.
+- `free-quests` is the page search engines can find. `quest-cards` is the private thank-you page after sign-up (noindex).
+- The home page questions appear twice: in the page and in the FAQ data in the head. Keep them the same.
+- The nine Rebels sundae is drawn in `index.html`; the clicks and lines are in `home.js`.
+- 1:1 prices are only in `info/1to1-info.pdf`, which robots.txt asks search engines to skip. Keep them off the pages.

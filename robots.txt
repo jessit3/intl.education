@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /info/
 
 Sitemap: https://intl.education/sitemap.xml
