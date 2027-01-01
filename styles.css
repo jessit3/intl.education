@@ -322,3 +322,15 @@ section:not(.worries) .bubble::after{border-color:var(--panel) transparent trans
 .sun-box p{max-width:62ch}
 .sun-box .eyebrow{margin-bottom:.6rem}
 @media (max-width:640px){.sun-box{grid-template-columns:1fr;gap:16px}.sun-box svg{width:56px;height:56px}}
+
+/* Top menu: four strands plus Explore */
+.dd{position:relative}.dd>summary,.md>summary{list-style:none;cursor:pointer;font-weight:700;font-size:1rem}.dd>summary::-webkit-details-marker,.md>summary::-webkit-details-marker{display:none}.dd>summary{padding:10px 0;white-space:nowrap}.dd>summary::after,.md>summary::after{content:'';display:inline-block;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);margin-left:9px}.dd[open]>summary::after,.md[open]>summary::after{transform:translateY(1px) rotate(225deg)}
+.dd>summary:focus-visible,.md>summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.dd-panel{position:absolute;right:-16px;top:calc(100% + 6px);z-index:50;min-width:240px;background:var(--white);border-radius:var(--radius);box-shadow:0 12px 32px rgba(60,36,21,.18);padding:10px}.nav .dd-panel a,.nav .mnav-panel .md a{display:block;padding:11px 14px;border-radius:10px;font-size:1.05rem}.nav .dd-panel a:hover{background:var(--panel);text-decoration:none}.nav [aria-current=page]{text-decoration:underline;text-underline-offset:5px}
+.mnav .md>summary{border:0;padding:12px 14px;font-weight:800;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center}.md+.md{border-top:1px solid var(--panel)}
+@media (max-width:940px){.dd{display:none}.mnav{display:block}.nav{gap:10px}.mnav-panel{min-width:min(300px,86vw);max-height:75vh;overflow:auto}}
+@media (max-width:1180px){.nav{gap:20px}}
+
+/* Inspire, Nurture, Transform, Learn: one color each, everywhere */
+.n-inspire{--n:#037A8C}.n-nurture{--n:#8a5299}.n-transform{--n:#4264ae}.n-learn{--n:#3c2415}.n-ex{--n:#5c4637}
+.dd>summary{color:var(--n);font-weight:800}.dd-panel p{margin:0;padding:8px 14px 4px;font-weight:800;color:var(--n);font-size:1rem}.dd-panel{min-width:350px;border-top:5px solid var(--n)}.to{font-style:normal}.md>summary span{color:var(--n)}.md>summary small{color:var(--ink-soft);font-size:.95rem;font-weight:600;margin-left:6px}
