@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261207e">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "EducationalOrganization", "@id": "https://intl.education/#org", "name": "INTL Education CIC", "alternateName": "INTL Edu", "url": "https://intl.education/", "logo": "https://intl.education/img/favicon-192.png", "email": "hello@intl.education", "identifier": "UK Company No. 14915357", "description": "A UK Community Interest Company offering project-based learning programs and a global community for young people aged 7 to 17 and their families.", "founder": [{"@type": "Person", "name": "Jess Marsh", "alternateName": "J.R. Tyerman"}, {"@type": "Person", "name": "James Marsh"}], "sameAs": ["https://www.facebook.com/worldschoolingquest", "https://www.instagram.com/mischieffinder", "https://www.linkedin.com/groups/14308733", "https://www.youtube.com/channel/UCuxvbKHPY7i7jGYEhXp7W8w", "https://twitter.com/MischiefFinder", "https://directories.onepercentfortheplanet.org/profile/intl-education-cic", "https://directory.socialenterprise.org.uk/s/detail/001PK000005iK1lYAE", "https://worldschool.substack.com/", "https://worldschooling.quest/", "https://rebelshandbook.com/"]}, {"@type": "WebSite", "name": "INTL Edu", "url": "https://intl.education/", "publisher": {"@id": "https://intl.education/#org"}}]}</script>
+<link rel="stylesheet" href="compass.css?v=20270101">
 </head>
 <body>
 
@@ -42,8 +43,8 @@
       <a href="quest">Quest</a>
       <a href="blog">Blog</a>
       <a href="about">About</a>
-      <details class="mnav"><summary aria-label="Open menu"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Menu</summary><div class="mnav-panel"><a href="respectful-rebels">Respectful Rebels</a><a href="ikc">Kids' Council</a><a href="rebels-handbook">Books</a><a href="quest">Quest</a><a href="blog">Blog</a><a href="about">About</a><a href="https://rebels.quest/diner?utm_source=intl.education&utm_medium=website&utm_campaign=home" target="_blank" rel="noopener">Visit the Diner</a></div></details>
-      <a class="btn btn-primary" href="https://rebels.quest/diner?utm_source=intl.education&utm_medium=website&utm_campaign=home" target="_blank" rel="noopener">Visit the Diner</a>
+      <details class="mnav"><summary aria-label="Open menu"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Menu</summary><div class="mnav-panel"><a href="respectful-rebels">Respectful Rebels</a><a href="ikc">Kids' Council</a><a href="rebels-handbook">Books</a><a href="quest">Quest</a><a href="blog">Blog</a><a href="about">About</a><a href="#compass" data-compass>Open the compass</a></div></details>
+      <a class="btn btn-primary btn-compass" href="#compass" data-compass>Open the compass</a>
     </nav>
   </div>
 </header>
@@ -57,16 +58,16 @@
         <h1 id="hero-title">We trust <span class="hl">in kids.<svg viewBox="0 0 120 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12c12-8 24-8 36 0s24 8 36 0 24-8 40 0" fill="none" stroke="#05ABC4" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
         <p class="lead">Real projects, a real voice and friends across the world, for curious young people who are ready for learning that fits them.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://rebels.quest/diner?utm_source=intl.education&utm_medium=website&utm_campaign=home" target="_blank" rel="noopener">Visit the Diner</a>
-          <a class="btn btn-ghost" href="https://rebels.quest/diner?utm_source=intl.education&utm_medium=website&utm_campaign=home" target="_blank" rel="noopener">Try a free puzzle</a>
+          <a class="btn btn-primary btn-compass" href="#compass" data-compass>Open the compass</a>
+          <a class="btn btn-ghost" href="respectful-rebels">See the January program</a>
         </div>
         <p class="note">Our 12-week Respectful Rebels program starts Friday, January 8, 2027.</p>
       </div>
 
       <!-- Large illustration: a globe with a tree of ideas growing out of it -->
-      <div class="hero-art" aria-hidden="true">
-        <!-- Animated INTL Edu logo: the globe turns, a head appears, and the colors of a curious mind bubble up inside it -->
-        <svg viewBox="0 0 520 520" class="logo-anim">
+      <button type="button" class="hero-art compass-globe" data-compass aria-label="Open the compass">
+        <svg class="compass-rose" viewBox="-100 -100 200 200" aria-hidden="true"><g transform="rotate(45)"><path d="M0-84L7-60L0-60Z" fill="#9a7029"/><path d="M0-84L-7-60L0-60Z" fill="#e9c877"/></g><g transform="rotate(135)"><path d="M0-84L7-60L0-60Z" fill="#9a7029"/><path d="M0-84L-7-60L0-60Z" fill="#e9c877"/></g><g transform="rotate(225)"><path d="M0-84L7-60L0-60Z" fill="#9a7029"/><path d="M0-84L-7-60L0-60Z" fill="#e9c877"/></g><g transform="rotate(315)"><path d="M0-84L7-60L0-60Z" fill="#9a7029"/><path d="M0-84L-7-60L0-60Z" fill="#e9c877"/></g><g transform="rotate(0)"><path d="M0-99L10-75L0-60Z" fill="#9a7029"/><path d="M0-99L-10-75L0-60Z" fill="#e9c877"/></g><g transform="rotate(90)"><path d="M0-99L10-75L0-60Z" fill="#9a7029"/><path d="M0-99L-10-75L0-60Z" fill="#e9c877"/></g><g transform="rotate(180)"><path d="M0-99L10-75L0-60Z" fill="#9a7029"/><path d="M0-99L-10-75L0-60Z" fill="#e9c877"/></g><g transform="rotate(270)"><path d="M0-99L10-75L0-60Z" fill="#9a7029"/><path d="M0-99L-10-75L0-60Z" fill="#e9c877"/></g></svg>
+        <svg viewBox="0 0 520 520" class="logo-anim" aria-hidden="true">
           <defs>
             <linearGradient id="neck-fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
             <mask id="head-fade" maskContentUnits="objectBoundingBox"><rect width="1" height="1" fill="url(#neck-fade)"/></mask>
@@ -97,7 +98,8 @@
             <circle class="bub b5" cx="284" cy="146" r="5" fill="#E8483F"/>
           </g>
         </svg>
-      </div>
+        <span class="compass-cue">Open the compass</span>
+      </button>
     </div>
   </section>
 
@@ -302,9 +304,9 @@
     <div class="wrap">
       <div>
         <h2 id="close-title" class="reveal">Let's find their spark again.</h2>
-        <p class="lead reveal">Start with one puzzle. See where it leads.</p>
+        <p class="lead reveal">Pick one direction. See where it leads.</p>
         <div class="btn-row reveal">
-          <a class="btn btn-light" href="https://rebels.quest/diner?utm_source=intl.education&utm_medium=website&utm_campaign=home" target="_blank" rel="noopener">Visit the Diner</a>
+          <a class="btn btn-light" href="#compass" data-compass>Open the compass</a>
         </div>
       </div>
       <svg viewBox="0 0 24 24" aria-hidden="true" class="float"><path d="M12 3.8c2.3 2.6 4.8 5.6 4.8 9.3 0 3.6-2.7 6.4-4.8 6.4s-4.8-2.8-4.8-6.4c0-1.8.8-3.2 1.7-4.5-.1 1.6.7 2.6 1.6 2.6.9 0 1.1-1 .8-1.9-.5-1.7-.2-3.6.7-5.5z" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/><circle cx="12" cy="12.3" r="1.6" fill="#05ABC4"/></svg>
@@ -334,6 +336,7 @@
 })();
 </script>
 <script src="globe.js" defer></script>
+<script src="compass.js?v=20270101" defer></script>
 <script src="consent.js?v=20261207f" defer></script>
 </body>
 </html>
