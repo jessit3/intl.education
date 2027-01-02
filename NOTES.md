@@ -37,3 +37,7 @@
 - Everyone also gets the `[lead] newsletter` tag and a thank-you email.
 - Never load interest.js on `kids.html`.
 - FEA Create: don't use its AI features (Build using AI, AI Studio, Ask AI). They may be charged for.
+
+## Made for One and Would Not Be Read: pictures
+- The progress page and the weekly email on `made-for-one` use a made-up child (Sam) and made-up numbers. Never use Leo's real results, grade or course.
+- `try.js` runs the small "Try it here" scene on `would-not-be-read`. The scene was written for the page. Never replace it with words from the real story.
