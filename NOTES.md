@@ -23,8 +23,17 @@
 - 1:1 prices are only in `info/1to1-info.pdf`, which robots.txt asks search engines to skip. Keep them off the pages.
 
 ## In the workshop (the roadmap pages)
-- `workshop`, `my-spark`, `meridia`, `rebels-path` and `rebel-reader` are all built from one file: `workshop.json`. Don't edit those five pages by hand.
+- `workshop`, `my-spark`, `meridia`, `rebels-path` and `would-not-be-read` are built from `workshop.json`. `made-for-one` and `back-a-rebel` have their words in `tools/build-workshop.py`. Don't edit those seven pages by hand.
+- `rebel-reader` is only a redirect to `would-not-be-read`.
+- Would Not Be Read is a private draft. Never publish its words, characters or file. Its screenshots must stay blurred.
 - To update one: change its "stage" (Idea, Building, Testing or Open), "now", "next" or "later" in `workshop.json`, set "updated" to today's date, then run `python3 tools/build-workshop.py`. Or ask Claude: "update My Spark on the workshop page."
 - New screenshots go in `img/workshop/` as .webp. Use sample names only, never a real child's.
 - After changing the menu or footer, run the script again so these pages match.
 - The home page questions follow Inspire, Nurture, Transform, Learn. Keep the same words in the page and in the FAQ data in the head.
+
+## Interest forms (interest.js)
+- One FEA Create form ("INTL interest form") serves the whole site. A link with `data-interest="..."` opens it, and that value picks the tag in the workflow "INTL interest form - thanks and tags".
+- Use these values exactly: Storytelling, Money sense, People sense, AI and digital, Meridia, My Spark, Rebels Path, Would Not Be Read, Respectful Rebels, Kids Council, Partnerships, Made for One. A new value needs a new branch in the workflow first.
+- Everyone also gets the `[lead] newsletter` tag and a thank-you email.
+- Never load interest.js on `kids.html`.
+- FEA Create: don't use its AI features (Build using AI, AI Studio, Ask AI). They may be charged for.
