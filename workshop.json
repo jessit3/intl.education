@@ -1,6 +1,11 @@
 {
-  "updated": "2027-01-01",
-  "stages": ["Idea", "Building", "Testing", "Open"],
+  "updated": "2027-01-02",
+  "stages": [
+    "Idea",
+    "Building",
+    "Testing",
+    "Open"
+  ],
   "projects": [
     {
       "id": "my-spark",
@@ -10,18 +15,47 @@
       "who": "Families with children who ask \"can I have?\"",
       "skill": "Money sense",
       "stage": "Testing",
-      "now": ["We're testing it with a few families first.", "We watch what children do when the idea is their own."],
-      "next": ["Fix what those families tell us.", "Open a few more trial places."],
-      "later": ["More ways for children to make something for their community."],
-      "cta": "Ask about the family trial",
-      "subject": "My Spark family trial",
-      "shots": [
-        ["my-spark-week.webp", "My Spark week view: a child's avatar walking a path toward a small flag, with a streak tracker below", "The week is a path, and they can see how far they've walked."],
-        ["my-spark-makers.webp", "My Spark Value Makers page with a list of jobs and a button to pitch an idea", "They can choose a job from the list, or pitch their own."]
+      "now": [
+        "We're testing it with a few families first.",
+        "We watch what children do when the idea is their own."
       ],
-      "glimpses": [["They name a price", "Then a grown-up says yes, no or let's talk."], ["Streaks can pause", "Away for a week? They ask for a break and pick it up again."], ["Giving has a place", "Some of what they earn can go to someone else."]],
+      "next": [
+        "Fix what those families tell us.",
+        "Open a few more trial places."
+      ],
+      "later": [
+        "More ways for children to make something for their community."
+      ],
+      "cta": "Tell me about the family trial",
+      "shots": [
+        [
+          "my-spark-week.webp",
+          "My Spark week view: a child's avatar walking a path toward a small flag, with a streak tracker below",
+          "The week is a path, and they can see how far they've walked."
+        ],
+        [
+          "my-spark-makers.webp",
+          "My Spark Value Makers page with a list of jobs and a button to pitch an idea",
+          "They can choose a job from the list, or pitch their own."
+        ]
+      ],
+      "glimpses": [
+        [
+          "They name a price",
+          "Then a grown-up says yes, no or let's talk."
+        ],
+        [
+          "Streaks can pause",
+          "Away for a week? They ask for a break and pick it up again."
+        ],
+        [
+          "Giving has a place",
+          "Some of what they earn can go to someone else."
+        ]
+      ],
       "title": "My Spark: a pocket money app where children create value | INTL Edu",
-      "desc": "My Spark is a family app in testing. Children spot a need, agree a price and do the work, with a parent or carer alongside. See screenshots and what's next."
+      "desc": "My Spark is a family app in testing. Children spot a need, agree a price and do the work, with a parent or carer alongside. See screenshots and what's next.",
+      "interest": "My Spark"
     },
     {
       "id": "meridia",
@@ -31,18 +65,46 @@
       "who": "Teens who'd rather play it than be told it",
       "skill": "Money sense",
       "stage": "Building",
-      "now": ["An early version is playable, and we're trying it out ourselves."],
-      "next": ["Play it with a small group of teens.", "Make the first hour easier to get into."],
-      "later": ["Life after 18: first jobs, more study or starting a business."],
-      "cta": "Tell me when I can try it",
-      "subject": "Tell me when Meridia is ready to try",
-      "shots": [
-        ["meridia-town.webp", "Meridia town map with a library, café, bank, market square and beach, next to an in-game phone listing jobs and courses", "Every building holds a choice: a job, a class, a friend, a bill."],
-        ["meridia-player.webp", "Meridia character maker with skin, hair, outfit and accessory options", "First they make someone who feels like them."]
+      "now": [
+        "An early version is playable, and we're trying it out ourselves."
       ],
-      "glimpses": [["Money isn't the only score", "Friends and wellbeing count, so working every hour has a cost."], ["Time moves", "Each turn is a few months. Small habits start to show."], ["It can be read aloud", "There's a calculator and an easier-reading mode, too."]],
+      "next": [
+        "Play it with a small group of teens.",
+        "Make the first hour easier to get into."
+      ],
+      "later": [
+        "Life after 18: first jobs, more study or starting a business."
+      ],
+      "cta": "Tell me when I can try it",
+      "shots": [
+        [
+          "meridia-town.webp",
+          "Meridia town map with a library, café, bank, market square and beach, next to an in-game phone listing jobs and courses",
+          "Every building holds a choice: a job, a class, a friend, a bill."
+        ],
+        [
+          "meridia-player.webp",
+          "Meridia character maker with skin, hair, outfit and accessory options",
+          "First they make someone who feels like them."
+        ]
+      ],
+      "glimpses": [
+        [
+          "Money isn't the only score",
+          "Friends and wellbeing count, so working every hour has a cost."
+        ],
+        [
+          "Time moves",
+          "Each turn is a few months. Small habits start to show."
+        ],
+        [
+          "It can be read aloud",
+          "There's a calculator and an easier-reading mode, too."
+        ]
+      ],
       "title": "Meridia: a financial literacy game for teens | INTL Edu",
-      "desc": "Meridia is a financial literacy life game for teens, now being built by INTL Education. Balance money, friends, wellbeing and skills from age 13. See screenshots and what's next."
+      "desc": "Meridia is a financial literacy life game for teens, now being built by INTL Education. Balance money, friends, wellbeing and skills from age 13. See screenshots and what's next.",
+      "interest": "Meridia"
     },
     {
       "id": "rebels-path",
@@ -52,39 +114,91 @@
       "who": "Teens leading a project of their own",
       "skill": "Leading a project",
       "stage": "Building",
-      "now": ["The main screens are designed."],
-      "next": ["Try it with a Respectful Rebels group."],
-      "later": ["A version for younger rebels, from age 10."],
+      "now": [
+        "The main screens are designed."
+      ],
+      "next": [
+        "Try it with a Respectful Rebels group."
+      ],
+      "later": [
+        "A version for younger rebels, from age 10."
+      ],
       "cta": "Tell me when I can try it",
-      "subject": "Tell me when Rebels Path is ready to try",
       "phone": true,
       "shots": [
-        ["rebels-path-home.webp", "Rebels Path home screen with a smiling campfire, this week's quest and a progress post reminder", "One quest a week, and a fire that grows with it."]
+        [
+          "rebels-path-home.webp",
+          "Rebels Path home screen with a smiling campfire, this week's quest and a progress post reminder",
+          "One quest a week, and a fire that grows with it."
+        ]
       ],
-      "glimpses": [["One step at a time", "This week's quest, a short checklist and nothing else shouting for attention."], ["Sixty seconds to share", "Voice, video, a photo or a few words all count."], ["Parents see the big picture", "You get a summary by email. What they type stays theirs."]],
+      "glimpses": [
+        [
+          "One step at a time",
+          "This week's quest, a short checklist and nothing else shouting for attention."
+        ],
+        [
+          "Sixty seconds to share",
+          "Voice, video, a photo or a few words all count."
+        ],
+        [
+          "Parents see the big picture",
+          "You get a summary by email. What they type stays theirs."
+        ]
+      ],
       "title": "Rebels Path: a project-based learning app for teens | INTL Edu",
-      "desc": "Rebels Path is the project-based learning app INTL Education is building for teens: one quest a week, short progress posts and a campfire that grows. See a screenshot and what's next."
+      "desc": "Rebels Path is the project-based learning app INTL Education is building for teens: one quest a week, short progress posts and a campfire that grows. See a screenshot and what's next.",
+      "interest": "Rebels Path"
     },
     {
-      "id": "rebel-reader",
-      "name": "Rebel Reader",
-      "line": "For children who can read, but would rather not.",
-      "about": "Choose-your-path stories with phonics tucked inside. They decide what happens next, and the page changes to suit their eyes.",
-      "who": "Reluctant readers and the people who read with them",
+      "id": "would-not-be-read",
+      "name": "Would Not Be Read",
+      "interest": "Would Not Be Read",
+      "line": "A story that waits for them to choose.",
+      "about": "An interactive campfire story. Nothing moves on until the reader decides, and what they pick changes what happens next. It’s for loving a story, on their own or read aloud together.",
+      "who": "Anyone who loves a story, and anyone who says they don’t",
       "skill": "Storytelling",
       "stage": "Building",
-      "now": ["One story, The Lantern Trail, is playable in an early version."],
-      "next": ["Read it with a few families and listen hard."],
-      "later": ["More stories, and versions for home and for school."],
-      "cta": "Tell me when I can try it",
-      "subject": "Tell me when Rebel Reader is ready to try",
-      "shots": [
-        ["rebel-reader-story.webp", "Rebel Reader story page: a rainy river with a broken bridge and the line It rained and rained", "The bridge is down. What they do about it is up to them."],
-        ["rebel-reader-comfort.webp", "Rebel Reader settings for background color, font, text size and spacing", "They set the color, font and spacing before they start."]
+      "now": [
+        "The opening is written, and you can play it from start to finish.",
+        "We’re keeping it private while we write the rest."
       ],
-      "glimpses": [["They steer", "Stories fork, so there's a reason to go back and try the other way."], ["Out loud or in their head", "They pick. The app can help when a word gets stuck."], ["It starts with what they love", "Nature, space, mysteries: they choose first."]],
-      "title": "Rebel Reader: choose-your-path stories for reluctant readers | INTL Edu",
-      "desc": "Rebel Reader is an interactive reading app in development for reluctant readers: choose-your-path stories, phonics support and comfort settings. See screenshots and what's next."
+      "next": [
+        "Finish the story.",
+        "Read it with a few families and watch which way they go."
+      ],
+      "later": [
+        "Share it with the people on the list first."
+      ],
+      "cta": "Save my seat by the fire",
+      "shots": [
+        [
+          "wnbr-choose.webp",
+          "A night-time campfire scene with three choices to pick from: a lantern, a map and a jar. All of the words are blurred.",
+          "Three things to choose from. We’ve blurred the words, because it’s still a private draft."
+        ],
+        [
+          "wnbr-offline.webp",
+          "The same campfire story on a tablet, with the Wi-Fi off and the screen locked to one app",
+          "Wi-Fi off, one story open, nothing else to tap."
+        ]
+      ],
+      "glimpses": [
+        [
+          "They decide",
+          "Every choice belongs to the reader. They can go back and try the other way."
+        ],
+        [
+          "It works with the internet off",
+          "No ads, no feed and no next video. Good for planes, tents and bedtime."
+        ],
+        [
+          "It can be the only thing open",
+          "You can lock an iPad, iPhone or Android device to the story until a grown-up ends it. We’ll show you how."
+        ]
+      ],
+      "title": "Would Not Be Read: an offline interactive story for kids | INTL Edu",
+      "desc": "Would Not Be Read is an interactive campfire story in progress. Kids choose what happens next, it works offline, and you can lock a tablet or phone to the story."
     }
   ]
 }

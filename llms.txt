@@ -16,7 +16,8 @@
 - [My Spark](https://intl.education/my-spark): family app where children earn by making something useful. In testing with a few families.
 - [Meridia](https://intl.education/meridia): financial literacy life game for teens. Early playable version.
 - [Rebels Path](https://intl.education/rebels-path): project-based learning app for Respectful Rebels. Being built.
-- [Rebel Reader](https://intl.education/rebel-reader): choose-your-path stories for reluctant readers. Early playable version.
+- [Would Not Be Read](https://intl.education/would-not-be-read): interactive, offline story where the reader chooses what happens next. Private draft; join the list.
+- [Made for One](https://intl.education/made-for-one): planned online evening where parents and carers make a learning game for their own child. No coding. First date to be announced.
 
 ## Books
 - [The Rebels' Handbook: Quests for the Quietly Curious](https://intl.education/rebels-handbook) by J.R. Tyerman (pen name of Jess Marsh): nine Quests for tweens and teens. Print, Kindle and eBook.
@@ -31,6 +32,9 @@
 - Ages 7 to 12: free quests, The Rebels' Handbook, and Worldschooling Quest for their parents and carers. Ages 13 to 17: Respectful Rebels.
 - Schools, charities and companies: [book a chat](https://calendar.app.google/jk6JABskxqexEBgn8) about partnerships, group programs or sponsored places.
 - Not exam preparation or tutoring.
+
+## Support a young person
+- [Back a rebel](https://intl.education/back-a-rebel): how small businesses and individuals can fund a place (£197 covers one teen), lend an hour or make an introduction.
 
 ## Contact
 - Email: hello@intl.education
