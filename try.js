@@ -1,0 +1,14 @@
+/* The small "Try it here" scene on would-not-be-read. Written for this page only: it is not from the story. */
+(()=>{const b=document.querySelector('.try-box');if(!b)return;const T={
+start:{easy:'The elevator stops between two floors. The lights hum. Then someone knocks. They’re knocking from the outside. You can see stairs on one side and a small window on the other.',hard:'The elevator shudders to a halt between two floors, and the lights begin to hum. Somebody knocks, politely, from the outside. To one side there’s a staircase; to the other, a window barely wider than your shoulders.'},
+stairs:{easy:'The stairs go down for a long time. At the bottom, there’s a door with your name on it. The paint is still wet.',hard:'The staircase descends for far longer than any building should allow. At the bottom waits a door bearing your name, its paint still glistening.'},
+window:{easy:'You climb out. There’s no street below. There’s only a whale, and it looks pleased to see you.',hard:'You wriggle through, expecting the street. Instead there’s a whale, drifting patiently at the level of your knees, and it appears to have been waiting.'}};
+let at='start',lv='easy',on=false;const t=b.querySelector('.try-text'),p=b.querySelector('.try-pick'),q=k=>b.querySelector('[data-try="'+k+'"]'),S=window.speechSynthesis;
+if(!S)q('say').remove();
+const hush=()=>{on=false;S&&S.cancel();q('say')&&q('say').setAttribute('aria-pressed','false');t.querySelectorAll('.on').forEach(x=>x.classList.remove('on'))};
+function draw(){hush();t.innerHTML='';T[at][lv].match(/[^.;]+[.;]/g).forEach(s=>{const e=document.createElement('span');e.textContent=s.trim();t.append(e,' ')});
+p.innerHTML=at=='start'?'<button type="button" data-pick="stairs">Take the stairs</button><button type="button" data-pick="window">Climb out of the window</button>':'<button type="button" data-pick="start">Go back and try the other way</button>'}
+function say(){const L=[...t.querySelectorAll('span')];let i=0;on=true;q('say').setAttribute('aria-pressed','true');S.cancel();const n=()=>{t.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));if(!on||i>=L.length)return hush();const e=L[i++],u=new SpeechSynthesisUtterance(e.textContent);u.lang='en-US';u.rate=.95;e.classList.add('on');u.onend=n;u.onerror=()=>on&&hush();S.speak(u)};n()}
+b.addEventListener('click',e=>{const k=e.target.closest('button');if(!k)return;const a=k.dataset.try;if(k.dataset.pick){at=k.dataset.pick;draw();p.querySelector('button').focus({preventScroll:true});return}
+if(a=='easy'||a=='hard'){lv=a;q('easy').setAttribute('aria-pressed',a=='easy');q('hard').setAttribute('aria-pressed',a=='hard');draw()}else if(a=='say')on?hush():say();else{const v=b.classList.toggle(a);k.setAttribute('aria-pressed',v)}});
+addEventListener('pagehide',()=>S&&S.cancel());draw()})();
